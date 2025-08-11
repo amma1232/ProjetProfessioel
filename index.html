@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOG In</title>
+    <link rel="stylesheet" href="./css\style.css">
+</head>
+<body>
+    <main class="container">
+       <form class="card"action="#" method="post"novalidation>
+        <h1>REGISTRATION</h1>
+        <div class="row two-cols">
+            <label class="field">
+                <span class="label-text">First Name*</span>
+                <input type="text"name="first Name" placeholder="Type Name" required/>
+            </label>
+            <label class="field">
+                <span class="label-text">Last Name*</span>
+                <input type="text"name="Last Name"placeholder="Type name" required/>
+            </label>
+        </div>
+
+            <label class="field">
+                <span class="label-text">Email*</span>
+                <input type="email"name="email"placeholder="Type email" required/>
+            </label>
+            <label class="field">
+                <span class="label-text">phone*</span>
+                <input type="tel"name="phone"placeholder="Type phone" required/>
+            </label>
+            <label class="field">
+                <span class="label-text">Select an Address</span>
+                <select name="addressType" required>
+                    <option value="choisir">--Choisir--<</option>
+                     <option value="Home">HOME</option>
+                     <option value="office">OFFICE</option>
+                      <option value="shop">SHOP</option>
+                </select>
+            </label>
+            <div class="row two-cols">
+                <label class="field">
+                    <span class="label-text">Door No</span>
+                    <input type="text"name="door"placeholder="Type door no"/>
+                </label>
+                <label class="field">
+                    <span class="label-text">Street</span>
+                      <input type="text"name="street"placeholder="Type street"/>              
+                </label>
+            </div>
+            <button class="btn"type="submit">REGISTRATION</button>
+            <p class="small">
+                Already have an account?
+                <a href="#"class="link">Log In</a>
+            </p>
+       </form>
+    </main>
+</body>
+</html>
